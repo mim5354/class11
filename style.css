@@ -1,0 +1,64 @@
+/* unvisited link */
+a:link {
+  color: red;
+}
+/* visited link */
+a:visited {
+  color: green;
+}
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+input:focus{
+    background-color: black;
+    width: 250px;
+    color: aqua;
+    font-size: 50px;
+}
+p{
+    /* display: none; */
+    background-color: aqua;
+    padding: 20px;
+}
+.c1 :hover p{
+    display: block;
+}
+p::first-letter{
+    font-weight: 900px;
+    font-size: 60px;
+    color: blueviolet;
+}
+::marker{
+    font-size: 20px;
+    color:rgb(23, 186, 17) ;
+}
+.c4::selection{
+    background-color: aquamarine;
+    font-size: 40px;
+    color: black;
+    align-items: center;
+}
+.parent{
+    display: flex;
+    gap: 5px;
+    margin-left: 70px;
+}
+.child1{
+    opacity:.4;
+}
+.child2{
+    opacity: 2;
+}
+.child3{
+    opacity:.8;
+}
